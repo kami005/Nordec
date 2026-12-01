@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NordExc | Global Trade &amp; Procurement Solutions</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1d2f6f;--navy2:#141f4d;--accent:#6d4bc3;--bg:#eceef4;--card:#fff;--text:#1d2f6f;--muted:#5d6275;--line:#d3d6e0;--soft:#5d6275;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12162b;--card:#1a1f3a;--text:#eef1f7;--muted:#a9b1c3;--line:#24324f}}
+:root[data-theme="dark"]{--bg:#12162b;--card:#1a1f3a;--text:#eef1f7;--muted:#a9b1c3;--line:#24324f}
+html{scroll-behavior:smooth;scroll-padding-top:calc(110px + env(safe-area-inset-top,0px))}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.7 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.15;margin:0}
+p{margin:0;color:var(--muted)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--navy);color:#fff}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--navy);z-index:30}
+.bar{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:14px 24px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}.logo svg{width:46px;height:46px;flex:none}.logo b{display:block;font:700 26px/1 'Arial Narrow',Impact,sans-serif;letter-spacing:.08em;background:linear-gradient(#fff,#9aa0ac);-webkit-background-clip:text;background-clip:text;color:transparent;border-bottom:2px solid #8d93a3;padding-bottom:4px}
+.logo small{display:block;font-size:8.5px;letter-spacing:.1em;color:#c3c8d4;margin-top:5px}
+nav{display:none}
+nav a{color:#c3c8d4;text-decoration:none;padding:8px 14px;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+nav a:hover,nav a:focus-visible{color:#fff}
+nav a.active{color:#fff;border-bottom-color:var(--accent)}
+.burger{background:none;border:0;color:#fff;font-size:30px;cursor:pointer;line-height:1}
+.menu{display:none;background:var(--navy);padding:0 24px 12px}
+.menu.open{display:block}
+.menu a{display:block;color:#c3c8d4;text-decoration:none;padding:16px 0;border-top:1px solid #3a4784}
+.menu a.active{color:#fff;font-weight:600}
+.hero{background:linear-gradient(135deg,rgba(29,47,111,.92),rgba(96,60,176,.88)),repeating-linear-gradient(115deg,#2f3f8f 0 2px,#1d2f6f 2px 40px);color:#fff;padding:90px 24px 110px}
+.wrap{max-width:1100px;margin:auto}
+.eyebrow{display:inline-block;color:#aab3c6;font-weight:500;letter-spacing:.14em;font-size:14px;padding-bottom:14px;border-bottom:1px solid #3b4b6b;margin-bottom:34px}
+.hero h1{font-size:clamp(40px,8vw,76px);max-width:14ch;margin-bottom:24px}
+.hero p{color:#c3c8d4;font-size:20px;max-width:34ch}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;padding:20px 44px;margin-top:30px;border:1px solid #3b4b6b;cursor:pointer}
+.hero .btn{background:#fff;color:var(--navy)}
+.btn:hover{opacity:.9}
+section{padding:80px 24px}
+.dark{background:var(--navy);color:#fff}
+.dark p{color:#c3c8d4;font-size:20px;max-width:40ch}
+.dark .label{color:#c3c8d4}
+h2{font-size:clamp(30px,5vw,44px);margin-bottom:22px}
+.label{color:var(--soft);font-weight:600;letter-spacing:.12em;font-size:14px;margin-bottom:10px}
+.cols{display:grid;gap:40px;margin-top:40px}
+.pillar{background:var(--card);padding:36px 32px;border-top:1px solid var(--line)}
+.pillar i{display:block;width:72px;height:2px;background:var(--accent);margin-bottom:34px}
+.pillar h3{font-size:25px;margin-bottom:14px}
+.story p+p{margin-top:18px}
+.svc{display:grid;gap:0}
+.svc article{padding:30px 0;border-top:1px solid var(--line)}
+.svc h3{font-size:28px;margin:10px 0 12px}
+.cta{background:var(--bg);text-align:left}
+.sector{padding:34px 0;border-top:1px solid var(--line)}
+.sector h3{font-size:30px;margin-bottom:16px}
+.cats{border-left:4px solid var(--accent);padding-left:22px;margin-top:26px}
+.cats small{display:block;color:var(--soft);font-weight:600;letter-spacing:.1em;font-size:14px}
+.cats span{display:block;color:var(--text);margin-top:6px}
+.js [data-page]{display:none}
+.js [data-page].on{display:block}
+.contact a{display:block;color:#e4e8f0;text-decoration:none;font-size:20px;margin-bottom:22px}
+.contact span{display:block;color:#8d97ad;font-size:16px}
+footer{background:var(--navy2);color:#8d97ad;text-align:center;padding:26px 24px;font-size:14px}
+
+/* Company Services Overview Section */
+.services-overview{background:var(--bg);padding:72px 24px}
+.svc-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:44px}
+.svc-head p{max-width:44ch}
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:24px}
+.svc-card{background:var(--card);padding:34px 30px;border-top:3px solid var(--accent);box-shadow:0 10px 30px rgba(20,31,77,.05);display:flex;flex-direction:column;gap:12px}
+.svc-num{color:var(--accent);font-weight:600;letter-spacing:.12em;font-size:12px}
+.svc-card h3{font-size:24px;line-height:1.2;margin:0;color:var(--text)}
+.svc-card p{font-size:16px;line-height:1.65}
+.svc-card-cta{background:var(--navy);color:#fff;border-top-color:#a78bfa;justify-content:space-between}
+.svc-card-cta .svc-num{color:#ddd6fe}
+.svc-card-cta h3{color:#fff}
+.svc-card-cta p{color:#c3c8d4}
+.svc-card-cta .btn{background:#fff;color:var(--navy);margin-top:8px;padding:13px 26px;font-size:15px;align-self:flex-start}
+
+/* Global Partner Network Map */
+.network-section{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.network-grid{display:grid;gap:28px;align-items:stretch}
+.map-card{border:1px solid var(--line);border-radius:4px;overflow:hidden;background:#0e1633;box-shadow:0 16px 40px rgba(20,31,77,.1)}
+.net-svg{display:block;width:100%;height:auto}
+.hub-pin.active circle:nth-child(2){fill:#a78bfa;stroke:#fff}
+.hub-panel{background:var(--bg);border:1px solid var(--line);padding:28px;display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.hub-pills{display:flex;flex-wrap:wrap;gap:8px}
+.hub-pill{background:var(--card);border:1px solid var(--line);color:var(--text);padding:8px 14px;font:600 13px/1 Inter,sans-serif;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.hub-pill:hover{border-color:var(--accent)}
+.hub-pill.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+.hub-tag{display:block;color:var(--accent);font-weight:600;letter-spacing:.12em;font-size:12px;margin-bottom:8px}
+.hub-detail h3{font-size:28px;margin-bottom:12px;color:var(--text)}
+.hub-detail p{font-size:16px;line-height:1.65;margin-bottom:20px}
+.hub-meta{border-left:4px solid var(--accent);padding-left:16px}
+.hub-meta small{display:block;color:var(--soft);font-weight:600;letter-spacing:.1em;font-size:12px}
+.hub-meta span{display:block;color:var(--text);font-weight:500;margin-top:4px;font-size:15px}
+
+/* Contact & Enquiry Form */
+.contact-grid{display:grid;gap:40px;align-items:start}
+.form-card{background:#141f4d;border:1px solid #3b4b6b;padding:32px;border-top:3px solid var(--accent)}
+.form-card h3{color:#fff;font-size:26px;margin-bottom:8px}
+.form-sub{color:#c3c8d4;font-size:15px;margin-bottom:24px}
+.enquiry-form{display:grid;gap:16px}
+.form-row{display:grid;gap:16px}
+.form-field{display:flex;flex-direction:column;gap:6px}
+.form-field label{color:#c3c8d4;font-size:13px;font-weight:600;letter-spacing:.04em}
+.form-field input,.form-field select,.form-field textarea{background:#0e1633;border:1px solid #3b4b6b;color:#fff;padding:12px 14px;font:400 15px/1.5 Inter,sans-serif;border-radius:2px;width:100%}
+.form-field input::placeholder,.form-field textarea::placeholder{color:#8d97ad}
+.form-field input:focus,.form-field select:focus,.form-field textarea:focus{outline:2px solid var(--accent);border-color:var(--accent)}
+.form-submit{margin-top:6px;padding:16px 32px;font-size:16px;border:0;width:100%}
+.form-success{padding:12px 0}
+.form-success h4{font-family:"Playfair Display",Georgia,serif;color:#fff;font-size:24px;margin:0 0 10px}
+.form-success p{color:#c3c8d4;font-size:16px;line-height:1.6}
+
+@media(min-width:820px){
+.network-grid{grid-template-columns:1.35fr 1fr}
+.contact-grid{grid-template-columns:.9fr 1.2fr}
+.form-row{grid-template-columns:1fr 1fr}
+.burger{display:none}nav{display:block}.menu{display:none!important}
+.cols{grid-template-columns:repeat(3,1fr)}
+.story{columns:2;column-gap:48px}.story p+p{margin-top:0}.story p{margin-bottom:18px}
+}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<header>
+ <div class="bar">
+  <a class="logo" href="#home" aria-label="NordExc home"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b5bdb"/><stop offset="1" stop-color="#7c4dff"/></linearGradient></defs><rect width="48" height="48" rx="11" fill="url(#lg)"/><path d="M14 35V13l20 22V13" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>NORDEXC</b><small>Global Trade &amp; Procurement Solutions</small></span></a>
+  <nav><a href="#home">Home</a><a href="#about">About Us</a><a href="#services">Services</a><a href="#industries">Industries</a><a href="#contact">Contact</a></nav>
+  <button class="burger" id="b" aria-label="Menu" aria-expanded="false">&#9776;</button>
+ </div>
+ <div class="menu" id="m"><a href="#home">Home</a><a href="#about">About Us</a><a href="#services">Services</a><a href="#industries">Industries</a><a href="#contact">Contact</a></div>
+</header>
+
+<main>
+<div class="hero" id="home" data-page="home"><div class="wrap">
+ <div class="eyebrow">OMAN &amp; GCC · UK &amp; EUROPE</div>
+ <h1>Global Trade &amp; Procurement Solutions</h1>
+ <p>Connecting Omani businesses with trusted UK and European suppliers.</p>
+ <a class="btn" href="#contact">Start an Enquiry</a>
+</div></div>
+
+<section class="services-overview" id="services-overview" data-page="home"><div class="wrap">
+ <div class="svc-head">
+  <div>
+   <div class="label">COMPANY SERVICES</div>
+   <h2>Complete Procurement &amp; Trade Support</h2>
+  </div>
+  <p>NordExc connects businesses in Oman and the GCC with verified UK and European manufacturers through one dedicated team.</p>
+ </div>
+ <div class="svc-grid">
+  <article class="svc-card">
+   <span class="svc-num">01</span>
+   <h3>Procurement &amp; Sourcing</h3>
+   <p>We manage the full procurement cycle on your behalf, from identifying the right products and suppliers through to negotiating terms and placing orders.</p>
+  </article>
+  <article class="svc-card">
+   <span class="svc-num">02</span>
+   <h3>Industrial Equipment</h3>
+   <p>We source machinery, plant equipment, and technical components from established UK and European manufacturers, matched to your exact specifications.</p>
+  </article>
+  <article class="svc-card">
+   <span class="svc-num">03</span>
+   <h3>Supplier Verification</h3>
+   <p>Before any commercial relationship begins, we conduct thorough due diligence on prospective suppliers, verifying credentials, trading history, and compliance standing.</p>
+  </article>
+  <article class="svc-card">
+   <span class="svc-num">04</span>
+   <h3>Trade Support</h3>
+   <p>From initial enquiry through to signed contract, we bridge Omani and GCC buyers with UK and European sellers, handling communication and documentation.</p>
+  </article>
+  <article class="svc-card">
+   <span class="svc-num">05</span>
+   <h3>Logistics Coordination</h3>
+   <p>We assist clients from order confirmation to final delivery, working alongside freight and logistics partners to keep every shipment on track.</p>
+  </article>
+  <article class="svc-card svc-card-cta">
+   <div>
+    <span class="svc-num">START AN ENQUIRY</span>
+    <h3 style="margin-top:10px;margin-bottom:12px">Need a Trusted UK or European Supplier?</h3>
+    <p>Share your requirements with the NordExc team. We respond to all enquiries within one business day.</p>
+   </div>
+   <a class="btn" href="mailto:procurement@nordexc.com">Contact Procurement</a>
+  </article>
+ </div>
+</div></section>
+
+<section class="dark" id="about" data-page="about"><div class="wrap">
+ <h2>Who We Are</h2>
+ <p>NordExc is a global trade and procurement company connecting businesses across Oman and the GCC with trusted suppliers in the UK and Europe.</p>
+</div></section>
+
+<section data-page="about"><div class="wrap">
+ <div class="label">OUR BACKGROUND</div>
+ <h2>Founded on a Vision for Smarter Procurement</h2>
+ <div class="story">
+  <p>NordExc was established under the umbrella of Rizvi Investment LLC, an Omani investment company with a long standing presence in the region’s commercial landscape. The founding vision was to make UK and European quality easier to reach for regional buyers.</p>
+  <p>Businesses in the region have long recognised the quality and reliability of UK and European goods, yet navigating unfamiliar supplier networks, verifying credentials, and managing cross border procurement has historically been complex and time consuming. NordExc was created to solve exactly that problem.</p>
+  <p>Drawing on Rizvi Investment LLC’s commercial experience and regional relationships, NordExc operates as a dedicated procurement bridge, handling sourcing, supplier verification, trade support, and logistics coordination on behalf of its clients. The result is a streamlined, trustworthy route to the international market, without the overhead of building those relationships in house.</p>
+ </div>
+ <div class="cols">
+  <div class="pillar"><i></i><h3>Regional Roots</h3><p>Grounded in Oman through Rizvi Investment LLC, we understand the commercial environment, regulatory landscape, and business culture of the GCC market.</p></div>
+  <div class="pillar"><i></i><h3>International Reach</h3><p>Our sourcing network spans established UK and European manufacturers and distributors, giving clients access to quality assured products and verified supply chains.</p></div>
+  <div class="pillar"><i></i><h3>End to End Service</h3><p>From the first enquiry to final delivery, one team manages sourcing, verification, trade support, and logistics, with clear communication throughout.</p></div>
+ </div>
+</div></section>
+
+<section id="services" data-page="services" style="background:var(--card)"><div class="wrap">
+ <h2>Services</h2>
+ <div class="svc">
+  <article><h3>Procurement &amp; Sourcing</h3><p>We manage the full procurement cycle on your behalf, from identifying the right products and suppliers through to negotiating terms and placing orders. Whether you need a single item or an ongoing supply arrangement, we handle the complexity so you can focus on running your business.</p></article>
+  <article><h3>Industrial Equipment</h3><p>We source machinery, plant equipment, and technical components from established UK and European manufacturers. Each enquiry is matched to suppliers with the relevant certifications and track record, and we work to your technical specifications to ensure the right fit.</p></article>
+  <article><h3>Supplier Verification</h3><p>Before any commercial relationship begins, we conduct thorough due diligence on prospective suppliers, verifying credentials, trading history, and compliance standing. Our clients deal only with genuine, reliable counterparties, reducing risk at every stage.</p></article>
+  <article><h3>Trade Support</h3><p>From initial enquiry through to signed contract, we support your purchasing and international procurement activities at every step. We bridge the gap between Omani and GCC buyers and UK or European sellers, handling communication, documentation, and commercial coordination.</p></article>
+  <article><h3>Logistics Coordination</h3><p>We assist clients through the supply process from order confirmation to final delivery, managing the moving parts that can otherwise cause delays. Working alongside freight and logistics partners, we keep your shipment on track and keep you informed throughout.</p></article>
+ </div>
+</div></section>
+
+<section class="dark" id="industries" data-page="industries"><div class="wrap">
+ <div class="label">INDUSTRIES</div>
+ <h2>Sectors We Serve</h2>
+ <p>NordExc delivers procurement and trade solutions across a broad range of industries, connecting Oman and GCC businesses with quality assured suppliers in the UK and Europe.</p>
+</div></section>
+
+<section data-page="industries" style="background:var(--card);padding-top:30px"><div class="wrap">
+ <div class="sector"><h3>Oil &amp; Gas</h3><p>NordExc sources specialist equipment and consumables for upstream, midstream, and downstream operations, working with verified UK and European manufacturers to meet the exacting standards of the energy sector.</p><div class="cats"><small>PRODUCT CATEGORIES</small><span>Valves, flanges, pressure vessels, instrumentation, safety equipment, pipeline fittings, pumps and related components.</span></div></div>
+ <div class="sector"><h3>Construction &amp; Infrastructure</h3><p>From large scale civil projects to commercial developments, NordExc supplies the materials and equipment that keep construction programmes on schedule and within specification.</p><div class="cats"><small>PRODUCT CATEGORIES</small><span>Structural steel, MEP equipment, power tools, lifting gear, safety systems, site machinery, building materials and more.</span></div></div>
+ <div class="sector"><h3>Manufacturing</h3><p>NordExc supports manufacturing operations with a reliable supply of machinery, spare parts, and industrial consumables sourced from established European producers.</p><div class="cats"><small>PRODUCT CATEGORIES</small><span>CNC machinery, conveyor systems, hydraulic components, industrial fasteners, lubricants, tooling and cutting equipment.</span></div></div>
+ <div class="sector"><h3>Power &amp; Energy</h3><p>NordExc sources electrical and mechanical equipment for power generation, transmission, and renewable energy projects, supporting the region’s expanding energy infrastructure.</p><div class="cats"><small>PRODUCT CATEGORIES</small><span>Transformers, switchgear, cables and cable management, generators, solar mounting systems, control panels, UPS systems.</span></div></div>
+ <div class="sector"><h3>Government &amp; Public Sector</h3><p>NordExc works with government bodies and public institutions to fulfil procurement requirements with full supplier verification and transparent documentation.</p><div class="cats"><small>PRODUCT CATEGORIES</small><span>Office equipment, IT hardware, fleet vehicles and parts, security systems, facility management supplies, specialist technical equipment.</span></div></div>
+</div></section>
+
+<section class="dark" data-page="home" style="padding:56px 24px"><div class="wrap">
+ <div class="label">HOW WE CONNECT</div>
+ <h2 style="font-size:clamp(26px,4vw,38px)">From Europe to Oman, end to end</h2>
+ <svg viewBox="0 0 800 300" style="width:100%;height:auto;display:block;margin-top:10px" role="img" aria-label="Animation of goods moving from the UK and Europe to Oman and the GCC">
+  <style>.flow{animation:fl 2.2s linear infinite}@keyframes fl{to{stroke-dashoffset:-28}}</style>
+  <path id="r" d="M120 170 Q400 10 680 170" fill="none" stroke="#6d4bc3" stroke-width="3" stroke-dasharray="4 10" stroke-linecap="round" class="flow"/>
+  <circle cx="120" cy="170" r="10" fill="#fff"/><circle cx="120" cy="170" r="10" fill="none" stroke="#9db0ff" stroke-width="2"><animate attributeName="r" values="10;34" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0" dur="2.4s" repeatCount="indefinite"/></circle>
+  <circle cx="680" cy="170" r="10" fill="#fff"/><circle cx="680" cy="170" r="10" fill="none" stroke="#b39bff" stroke-width="2"><animate attributeName="r" values="10;34" dur="2.4s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0" dur="2.4s" begin="1.2s" repeatCount="indefinite"/></circle>
+  <rect x="-11" y="-11" width="22" height="22" rx="5" fill="#fff"><animateMotion dur="5s" repeatCount="indefinite"><mpath href="#r"/></animateMotion></rect>
+  <text x="120" y="222" fill="#fff" font-size="26" font-family="Inter,sans-serif" font-weight="600" text-anchor="middle">UK &amp; Europe</text>
+  <text x="680" y="222" fill="#fff" font-size="26" font-family="Inter,sans-serif" font-weight="600" text-anchor="middle">Oman &amp; GCC</text>
+  <g fill="#c3c8d4" font-size="30" font-family="'Playfair Display',Georgia,serif" text-anchor="middle">
+   <text x="400" y="130" opacity="0">Source<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.05;.22;.25;1" dur="12s" begin="0s" repeatCount="indefinite"/></text>
+   <text x="400" y="130" opacity="0">Verify<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.05;.22;.25;1" dur="12s" begin="3s" repeatCount="indefinite"/></text>
+   <text x="400" y="130" opacity="0">Ship<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.05;.22;.25;1" dur="12s" begin="6s" repeatCount="indefinite"/></text>
+   <text x="400" y="130" opacity="0">Deliver<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.05;.22;.25;1" dur="12s" begin="9s" repeatCount="indefinite"/></text>
+  </g>
+ </svg>
+</div></section>
+
+<section class="network-section" id="partner-network" data-page="home about"><div class="wrap">
+ <div class="svc-head">
+  <div>
+   <div class="label">GLOBAL PARTNER NETWORK</div>
+   <h2>Verified Hubs Across Europe &amp; the GCC</h2>
+  </div>
+  <p>Select a regional hub to explore our verified supplier corridors and logistics gateways.</p>
+ </div>
+
+ <div class="network-grid">
+  <div class="map-card">
+   <svg viewBox="0 0 720 420" class="net-svg" role="img" aria-label="Interactive map of NordExc partner hubs in Europe and the GCC">
+    <defs>
+     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+     </pattern>
+    </defs>
+    <rect width="720" height="420" fill="#0e1633"/>
+    <rect width="720" height="420" fill="url(#grid)"/>
+
+    <!-- Stylized Europe & UK silhouette -->
+    <path d="M90 120 L130 85 L165 95 L155 135 L115 150 Z" fill="#1d2f6f" stroke="#3b4b6b" stroke-width="1.5"/>
+    <path d="M175 100 L260 80 L330 110 L355 160 L300 205 L235 215 L185 180 Z" fill="#1d2f6f" stroke="#3b4b6b" stroke-width="1.5"/>
+    <!-- Stylized Arabian Peninsula & GCC silhouette -->
+    <path d="M445 235 L535 220 L595 260 L625 320 L570 365 L485 355 L440 295 Z" fill="#1d2f6f" stroke="#3b4b6b" stroke-width="1.5"/>
+
+    <!-- Animated trade routes -->
+    <path d="M130 120 Q330 60 575 315" fill="none" stroke="#6d4bc3" stroke-width="2" stroke-dasharray="5 7" opacity="0.85"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="1.8s" repeatCount="indefinite"/></path>
+    <path d="M245 135 Q405 110 575 315" fill="none" stroke="#a78bfa" stroke-width="2" stroke-dasharray="5 7" opacity="0.85"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="2.1s" repeatCount="indefinite"/></path>
+    <path d="M280 185 Q430 175 550 275" fill="none" stroke="#6d4bc3" stroke-width="2" stroke-dasharray="5 7" opacity="0.85"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur="2.4s" repeatCount="indefinite"/></path>
+
+    <!-- Hub Pins -->
+    <g class="hub-pin" data-hub="uk" transform="translate(130,120)" style="cursor:pointer">
+     <circle r="16" fill="rgba(109,75,195,0.28)"/>
+     <circle r="7" fill="#fff" stroke="#6d4bc3" stroke-width="3"/>
+     <text x="0" y="-18" fill="#e4e8f0" font-size="12" font-family="Inter,sans-serif" font-weight="600" text-anchor="middle">London</text>
+    </g>
+    <g class="hub-pin" data-hub="de" transform="translate(245,135)" style="cursor:pointer">
+     <circle r="16" fill="rgba(109,75,195,0.28)"/>
+     <circle r="7" fill="#fff" stroke="#6d4bc3" stroke-width="3"/>
+     <text x="0" y="-18" fill="#e4e8f0" font-size="12" font-family="Inter,sans-serif" font-weight="600" text-anchor="middle">Frankfurt</text>
+    </g>
+    <g class="hub-pin" data-hub="it" transform="translate(280,185)" style="cursor:pointer">
+     <circle r="16" fill="rgba(109,75,195,0.28)"/>
+     <circle r="7" fill="#fff" stroke="#6d4bc3" stroke-width="3"/>
+     <text x="0" y="24" fill="#e4e8f0" font-size="12" font-family="Inter,sans-serif" font-weight="600" text-anchor="middle">Milan</text>
+    </g>
+    <g class="hub-pin" data-hub="ae" transform="translate(550,275)" style="cursor:pointer">
+     <circle r="16" fill="rgba(167,139,250,0.32)"/>
+     <circle r="7" fill="#fff" stroke="#a78bfa" stroke-width="3"/>
+     <text x="0" y="-16" fill="#e4e8f0" font-size="12" font-family="Inter,sans-serif" font-weight="600" text-anchor="middle">Dubai</text>
+    </g>
+    <g class="hub-pin active" data-hub="om" transform="translate(575,315)" style="cursor:pointer">
+     <circle r="20" fill="rgba(167,139,250,0.35)"><animate attributeName="r" values="12;24;12" dur="2.6s" repeatCount="indefinite"/></circle>
+     <circle r="8" fill="#fff" stroke="#a78bfa" stroke-width="3"/>
+     <text x="0" y="25" fill="#fff" font-size="13" font-family="Inter,sans-serif" font-weight="600" text-anchor="middle">Muscat</text>
+    </g>
+   </svg>
+  </div>
+
+  <div class="hub-panel">
+   <div class="hub-pills">
+    <button type="button" class="hub-pill active" data-hub="om">Muscat</button>
+    <button type="button" class="hub-pill" data-hub="uk">London</button>
+    <button type="button" class="hub-pill" data-hub="de">Frankfurt</button>
+    <button type="button" class="hub-pill" data-hub="it">Milan</button>
+    <button type="button" class="hub-pill" data-hub="ae">Dubai</button>
+   </div>
+   <div class="hub-detail">
+    <span class="hub-tag" id="hubTag">REGIONAL HEADQUARTERS</span>
+    <h3 id="hubTitle">Muscat, Oman</h3>
+    <p id="hubDesc">Grounded in Oman under Rizvi Investment LLC, managing client enquiries, compliance documentation, and local delivery coordination.</p>
+    <div class="hub-meta">
+     <small>KEY FOCUS AREAS</small>
+     <span id="hubSectors">Government, Energy, Commercial Enterprises</span>
+    </div>
+   </div>
+  </div>
+ </div>
+</div></section>
+
+<section class="cta" data-page="home contact"><div class="wrap">
+ <h2>Ready to discuss your requirements?</h2>
+ <p>Get in touch with the NordExc team to start a procurement enquiry. We respond to all enquiries within one business day.</p>
+ <a class="btn" href="mailto:procurement@nordexc.com">Start an Enquiry</a>
+</div></section>
+
+<section class="dark contact" id="contact" data-page="contact"><div class="wrap">
+ <div class="contact-grid">
+  <div>
+   <div class="label">GET IN TOUCH</div>
+   <h2>Contact &amp; Procurement Enquiries</h2>
+   <p style="margin-bottom:32px">Reach our team directly by email or submit your procurement requirements using the enquiry form. We respond to all enquiries within one business day.</p>
+   <span>General</span><a href="mailto:info@nordexc.com">info@nordexc.com</a>
+   <span>Sales</span><a href="mailto:sales@nordexc.com">sales@nordexc.com</a>
+   <span>Procurement</span><a href="mailto:procurement@nordexc.com">procurement@nordexc.com</a>
+   <span>Regional Office</span><p style="font-size:18px;color:#e4e8f0;margin-top:4px">Muscat, Sultanate of Oman</p>
+  </div>
+
+  <div class="form-card">
+   <h3>Start a Trade or Procurement Enquiry</h3>
+   <p class="form-sub">Share your product, equipment, or supplier verification requirements below.</p>
+   <form id="enquiryForm" class="enquiry-form">
+    <div class="form-row">
+     <div class="form-field">
+      <label for="fName">Full Name</label>
+      <input id="fName" name="name" type="text" placeholder="Tariq Al Harthy" required>
+     </div>
+     <div class="form-field">
+      <label for="fCompany">Company Name</label>
+      <input id="fCompany" name="company" type="text" placeholder="Oman Industrial LLC" required>
+     </div>
+    </div>
+    <div class="form-row">
+     <div class="form-field">
+      <label for="fEmail">Work Email</label>
+      <input id="fEmail" name="email" type="email" placeholder="name@company.om" required>
+     </div>
+     <div class="form-field">
+      <label for="fPhone">Phone Number</label>
+      <input id="fPhone" name="phone" type="tel" placeholder="+968 9000 0000">
+     </div>
+    </div>
+    <div class="form-row">
+     <div class="form-field">
+      <label for="fSector">Industry Sector</label>
+      <select id="fSector" name="sector">
+       <option value="Oil & Gas">Oil &amp; Gas</option>
+       <option value="Construction & Infrastructure">Construction &amp; Infrastructure</option>
+       <option value="Manufacturing">Manufacturing</option>
+       <option value="Power & Energy">Power &amp; Energy</option>
+       <option value="Government & Public Sector">Government &amp; Public Sector</option>
+      </select>
+     </div>
+     <div class="form-field">
+      <label for="fService">Service Needed</label>
+      <select id="fService" name="service">
+       <option value="Procurement & Sourcing">Procurement &amp; Sourcing</option>
+       <option value="Industrial Equipment">Industrial Equipment</option>
+       <option value="Supplier Verification">Supplier Verification</option>
+       <option value="Trade Support">Trade Support</option>
+       <option value="Logistics Coordination">Logistics Coordination</option>
+      </select>
+     </div>
+    </div>
+    <div class="form-field">
+     <label for="fDetails">Requirement Details</label>
+     <textarea id="fDetails" name="details" rows="4" placeholder="Describe the equipment, materials, specifications, or delivery timeline." required></textarea>
+    </div>
+    <button type="submit" class="btn form-submit">Submit Enquiry</button>
+   </form>
+   <div id="enquirySuccess" class="form-success" style="display:none">
+    <span class="hub-tag" style="color:#a78bfa">ENQUIRY RECEIVED</span>
+    <h4>Thank You for Contacting NordExc</h4>
+    <p id="enquirySummary"></p>
+    <button type="button" id="enquiryReset" class="btn" style="background:#fff;color:var(--navy);padding:12px 24px;margin-top:18px;font-size:14px">Send Another Enquiry</button>
+   </div>
+  </div>
+ </div>
+</div></section>
+</main>
+
+<footer>© 2026 NordExc. All rights reserved.</footer>
+
+<script>
+var P=['home','about','services','industries','contact'];
+function route(){
+ var h=(location.hash||'#home').slice(1);
+ if(P.indexOf(h)<0)h='home';
+ document.querySelectorAll('[data-page]').forEach(function(e){
+  e.classList.toggle('on',e.dataset.page.split(' ').indexOf(h)>-1);
+ });
+ document.querySelectorAll('nav a, .menu a').forEach(function(a){
+  a.classList.toggle('active',a.getAttribute('href')==='#'+h);
+ });
+ window.scrollTo(0,0);
+ document.title='NordExc | '+h.charAt(0).toUpperCase()+h.slice(1);
+}
+window.addEventListener('hashchange',route);
+route();
+
+var b=document.getElementById('b'),m=document.getElementById('m');
+b.onclick=function(){
+ var o=m.classList.toggle('open');
+ b.setAttribute('aria-expanded',o);
+ b.innerHTML=o?'&#10005;':'&#9776;';
+};
+m.querySelectorAll('a').forEach(function(a){
+ a.onclick=function(){
+  m.classList.remove('open');
+  b.setAttribute('aria-expanded','false');
+  b.innerHTML='&#9776;';
+ };
+});
+
+(function(){
+ var hubs=[
+  {id:'uk',name:'London, United Kingdom',tag:'EUROPEAN SOURCING HUB',desc:'Direct access to British industrial manufacturers, valve and instrumentation specialists, and certified engineering suppliers.',sectors:'Oil & Gas, Power & Energy, Industrial Machinery'},
+  {id:'de',name:'Frankfurt, Germany',tag:'PRECISION ENGINEERING',desc:'Verified partnerships with German automation, CNC machinery, hydraulic component, and plant equipment producers.',sectors:'Manufacturing, Infrastructure, Technical Systems'},
+  {id:'it',name:'Milan, Italy',tag:'PROCESS & MEP SUPPLY',desc:'Established European suppliers for pressure vessels, switchgear, structural components, and commercial building systems.',sectors:'Construction, Power Generation, Heavy Industry'},
+  {id:'om',name:'Muscat, Oman',tag:'REGIONAL HEADQUARTERS',desc:'Grounded in Oman under Rizvi Investment LLC, managing client enquiries, compliance documentation, and local delivery coordination.',sectors:'Government, Energy, Commercial Enterprises'},
+  {id:'ae',name:'Dubai, UAE',tag:'GCC LOGISTICS GATEWAY',desc:'Strategic freight, sea and air consolidation, and customs coordination serving Oman and the wider GCC.',sectors:'Cross Border Freight, Regional Distribution'}
+ ];
+ var titleEl=document.getElementById('hubTitle');
+ var tagEl=document.getElementById('hubTag');
+ var descEl=document.getElementById('hubDesc');
+ var sectorsEl=document.getElementById('hubSectors');
+ var buttons=document.querySelectorAll('[data-hub]');
+ if(!titleEl)return;
+ function selectHub(id){
+  var h=hubs.find(function(item){return item.id===id;})||hubs[0];
+  tagEl.textContent=h.tag;
+  titleEl.textContent=h.name;
+  descEl.textContent=h.desc;
+  sectorsEl.textContent=h.sectors;
+  buttons.forEach(function(btn){
+   btn.classList.toggle('active',btn.getAttribute('data-hub')===h.id);
+  });
+ }
+ buttons.forEach(function(btn){
+  btn.onclick=function(){selectHub(btn.getAttribute('data-hub'));};
+ });
+ selectHub('om');
+})();
+
+(function(){
+ var form=document.getElementById('enquiryForm');
+ var successBox=document.getElementById('enquirySuccess');
+ var summaryEl=document.getElementById('enquirySummary');
+ var resetBtn=document.getElementById('enquiryReset');
+ if(!form)return;
+ form.onsubmit=function(e){
+  e.preventDefault();
+  var name=document.getElementById('fName').value.trim();
+  var company=document.getElementById('fCompany').value.trim();
+  var sector=document.getElementById('fSector').value;
+  var service=document.getElementById('fService').value;
+  summaryEl.textContent='Thank you, '+name+(company?' from '+company:'')+'. Your '+service.toLowerCase()+' enquiry for '+sector+' has been recorded, and our Muscat procurement team will reply within one business day.';
+  form.style.display='none';
+  successBox.style.display='block';
+ };
+ resetBtn.onclick=function(){
+  form.reset();
+  successBox.style.display='none';
+  form.style.display='grid';
+ };
+})();
+</script>
+</body>
+</html>
